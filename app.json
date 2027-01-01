@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "Journey",
-    "slug": "journey-goals",
-    "scheme": "journey",
+    "name": "FIIT",
+    "slug": "fiit",
+    "scheme": "fiit",
     "userInterfaceStyle": "dark",
     "orientation": "portrait",
     "version": "0.0.1",
     "icon": "./assets/icon.png",
     "android": {
-      "package": "com.henrytado2002.journey",
+      "package": "com.henrytado2002.fiit",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#333333"
