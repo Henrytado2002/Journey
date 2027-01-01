@@ -6,6 +6,14 @@
     "userInterfaceStyle": "dark",
     "orientation": "portrait",
     "version": "0.0.1",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.henrytado2002.journey",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#333333"
+      }
+    },
     "web": {
       "output": "static",
       "bundler": "metro"
@@ -17,8 +25,16 @@
     "experiments": {
       "typedRoutes": true
     },
-    "android": {
-      "package": "com.anonymous.journeygoals"
-    }
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "0ef49e45-2fc7-434d-8d8c-8aa64abc047f"
+      }
+    },
+    "owner": "henrytado2002"
   }
 }
